@@ -3,7 +3,7 @@
 
 package:
   name: r-geodist
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 18e443731c399395a3adc758bd9e50807c77f8d971f9c2e9473e3d68b702ccc8
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
